@@ -1,5 +1,5 @@
 ## 📑Table of Contents
-- [Home](https://github.com/KMiseckas/SimpleCommands-Community/wiki)
+- [Simple Commands](https://github.com/KMiseckas/SimpleCommands-Community/wiki)
 - [Quick Guide](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Quick-Guide)
   * [Basics](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Basics)
   * [Commands](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Commands)
