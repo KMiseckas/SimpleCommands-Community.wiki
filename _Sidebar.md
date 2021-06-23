@@ -1,5 +1,5 @@
 - [Home]()
-- [Quick Guide](/Quick-Guide)
+- [Quick Guide](#/Quick-Guide)
   * [Basics](/Basics)
   * [Commands](/Commands)
   * [Default Type Parsers](/Default-Type-Parsers)
