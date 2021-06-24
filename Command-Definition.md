@@ -22,7 +22,7 @@ private static void CommandMethodOne(int x, int y = 2){}
 public void CommandMethodTwo(int x){}
 ```
 
-If an instance of a object that contains a command does not exit, the console will output an error message.
+If an instance of a object that contains a command does not exit, the console will safely output an error message.
 
 > Note: Command keys must be unique, so if a `SCCommand` attribute is used on an overloaded method, the system will throw an exception if a custom command key has not been provided.
 
