@@ -14,7 +14,7 @@ A quick and simple `Drag-n-Drop` solution for creating an in-game command consol
 
 > **Note**: Console UI has been designed to fit a landscape screen. The default console UI does not take mobile devices into consideration. This however can be reimplemented or adjusted by the user by creating a custom UI.
 
-### Quick Links
+## Quick Links
 - [**Quick Guide**](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Quick-Guide) to get started.
 - [**Asset Store Page**](https://github.com/KMiseckas/SimpleCommands-Community/wiki).
 - [**Issues Page**](https://github.com/KMiseckas/SimpleCommands-Community/issues) for bug, query or feature requests.
