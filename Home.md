@@ -14,8 +14,6 @@ A quick and simple `Drag-n-Drop` solution for creating an in-game command consol
 
 > **Note**: Console UI has been designed to fit a landscape screen. The default console UI does not take mobile devices into consideration. This however can be reimplemented or adjusted by the user by creating a custom UI.
 
-> **Note**: Commands that are executed on `Non-Static` methods can only be invoked onto monobehaviours, however, this behaviour can be added by the user as an extension of the default system.
-
 This asset contains two main name spaces. The `Base` and `Implementations`.
 `SimpleCommands.Runtime.Base.*`
 `SimpleCommands.Runtime.Implemenations.*`
