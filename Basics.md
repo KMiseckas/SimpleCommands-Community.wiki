@@ -3,6 +3,8 @@ Simply 'Drag-n-Drop' the `SCDefault` prefab into a scene.
 
 - **`SCDefault` prefab path**: *Assets/SimpleCommands/Assets/SCDefault.prefab*
 
+> **Note**: Unity may complain of multiple `EventSystem` instances, in that case, feel free to remove the `EventSystem` from the prefab and use your own.
+
 ### Input
 The command console supports both `legacy` and the `new input system`. It uses `Pre-processors` to detect which input is being used by open Unity project. As well as using keyboard input, several buttons have been provided in the default console UI implementation.
 
@@ -25,4 +27,4 @@ The suggestion box also displays some useful information such as the number of a
 ### Print Console Log
 Another base feature is the ability to print the console to a `.txt` file. Use the `print` button or command `sc_print`.  
   
-> Note: Clearing the console does not clear the full history, this means the log file will still contain all the cleared text.
+> **Note**: Clearing the console does not clear the full history, this means the log file will still contain all the cleared text.
