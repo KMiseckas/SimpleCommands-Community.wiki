@@ -1,10 +1,5 @@
-A quick `Drag-n-Drop` solution for creating an in-game command console, easy command definitions, and extensible features within Unity.   
-Designed for simplicity, no clutter, no mess.
-
-### Quick Links
-- [**Quick Guide**](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Quick-Guide) to get started.
-- [**Asset Store Page**](https://github.com/KMiseckas/SimpleCommands-Community/wiki).
-- [**Issues Page**](https://github.com/KMiseckas/SimpleCommands-Community/issues) for bug, query or feature requests.
+## Simple Commands - Unity In-Game Console
+A quick and simple `Drag-n-Drop` solution for creating an in-game command console with easy command definitions, and extensible features.
 
 ### Features
 Easy set-up with a drag-n-drop prefab, works out of the box.
@@ -28,3 +23,8 @@ This asset contains two main name spaces. The `Base` and `Implementations`.
 The asset is split into the above name spaces to separate the core logic from the implemented (extensible / changeable) logic. The classes within the implemented namespace can be considered as default components that are responsible for executing different jobs once the `core` class requests it. These classes can be extended to amend or add onto their logic as well as be completely replaced with user defined behaviour by implementing the corresponding interfaces.
 
 More on customization in the [Customization](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Customization) section and current implementation in the [Default Implementation](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Default-Implementation) section.  
+
+### Quick Links
+- [**Quick Guide**](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Quick-Guide) to get started.
+- [**Asset Store Page**](https://github.com/KMiseckas/SimpleCommands-Community/wiki).
+- [**Issues Page**](https://github.com/KMiseckas/SimpleCommands-Community/issues) for bug, query or feature requests.
