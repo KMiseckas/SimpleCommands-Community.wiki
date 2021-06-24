@@ -1,11 +1,13 @@
-### Sub-Sections
+## Sub-Sections
 The following sub-sections will outline the set-up required to make full use of the default implementations of `Simple Commands` console and commands.
 
 - [**Basics**](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Basics) : Outline how to get the console up and running as well as the input that controls the console.
-- [**Commands**](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Commands): Shows how to use and define commands.
+- [**Commands Usage**](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Commands-Usage): Shows how to use commands.
+- [**Command Definition**](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Command-Definition): Shows how to define commands.
 - [**Type Parsers**](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Default-Type-Parsers): List of default type parsers.
+- [**Target Parsers**](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Default-Target-Parsers): List of default target parsers.
 
-### NameSpace
+## NameSpace
 
 This asset contains two main name spaces. The `Base` and `Implementations`.
 - `SimpleCommands.Runtime.Base.*`
