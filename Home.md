@@ -1,14 +1,12 @@
-A quick drag-n-drop solution for creating an in-game command console, easy command definitions and extensible features within Unity. 
-
+A quick `Drag-n-Drop` solution for creating an in-game command console, easy command definitions, and extensible features within Unity.   
 Designed for simplicity, no clutter, no mess.
 
-Unity Asset Store: [SimpleCommands](https://github.com/KMiseckas/SimpleCommands-Community/wiki)
+### Quick Links
+- [**Quick Guide**](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Quick-Guide) to get started.
+- [**Asset Store Page**](https://github.com/KMiseckas/SimpleCommands-Community/wiki).
+- [**Issues Page**](https://github.com/KMiseckas/SimpleCommands-Community/issues) for bug, query or feature requests.
 
-Bug, query or requesting a feature? Raise an [Issue](https://github.com/KMiseckas/SimpleCommands-Community/issues).
-
-Please use the [Quick Guide](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Quick-Guide) to get started with the asset. 
-
-Features:
+### Features
 Easy set-up with a drag-n-drop prefab, works out of the box.
 Performance in mind, stores all commands and method details on game initialization.
 Command definitions using [SCComand] attribute.
