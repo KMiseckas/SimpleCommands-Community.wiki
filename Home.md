@@ -1,20 +1,20 @@
 ## Simple Commands - Unity In-Game Console
 A quick and simple `Drag-n-Drop` solution for creating an in-game command console with easy command definitions, and extensible features.
 
-### Features
-Easy set-up with a drag-n-drop prefab, works out of the box.
-Performance in mind, stores all commands and method details on game initialization.
-Command definitions using [SCComand] attribute.
-Command execution on static and non-static functions.
-Extensible list of `Type` parsers for command arguments.
-Extensible list of `Target` parsers for command invoke target argument.
-Command suggestion panel.
-Support for Legacy & New input system.
-Support methods with any amount of parameters (including optional parameters).
+### Main Features
+* Easy set-up using 'Drag-n-Drop' prefab.
+* Built on top of interfaces, easily extensible.
+* Fast command definitions using `[SCComand]` attribute.
+* Command execution on static and non-static functions.
+* Extensible list of `Type` parsers for command arguments.
+* Extensible list of `Target` parsers for command invoke targets.
+* Command suggestion & detail UI panel.
+* Support for Legacy & New input system.
+* Support commands with any amount of parameters (including optional parameters).
 
-Note: Console UI has been designed to fit a landscape screen. The default console UI does not take mobile devices into consideration. This however can be reimplemented or adjusted by the user by creating a custom UI.
+> **Note**: Console UI has been designed to fit a landscape screen. The default console UI does not take mobile devices into consideration. This however can be reimplemented or adjusted by the user by creating a custom UI.
 
-Note: Commands that are executed on `Non-Static` methods can only be invoked onto monobehaviours, however, this behaviour can be added by the user as an extension of the default system.
+> **Note**: Commands that are executed on `Non-Static` methods can only be invoked onto monobehaviours, however, this behaviour can be added by the user as an extension of the default system.
 
 This asset contains two main name spaces. The `Base` and `Implementations`.
 `SimpleCommands.Runtime.Base.*`
