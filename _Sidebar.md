@@ -4,6 +4,7 @@
   * [Basics](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Basics)
   * [Commands](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Commands)
   * [Default Type Parsers](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Default-Type-Parsers)
+  * [Default Target Parsers](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Default-Target-Parsers)
 - [Customization](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Customization)
   * [Custom Type Parsing](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Custom-Type-Parsing)
   * [Custom Target Parsing](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Custom-Target-Parsing)
