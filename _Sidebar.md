@@ -3,6 +3,7 @@
 - [Quick Guide](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Quick-Guide)
   * [Basics](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Basics)
   * [Commands Usage](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Commands-Usage)
+  * [Command Definition](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Command-Definition)
   * [Default Type Parsers](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Default-Type-Parsers)
   * [Default Target Parsers](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Default-Target-Parsers)
 - [Customization](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Customization)
