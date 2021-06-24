@@ -1,5 +1,5 @@
 ### Sub-Sections
-The following sub-sections will outline the information required to make full use of the default implementations of `Simple Commands` console and commands.
+The following sub-sections will outline the set-up required to make full use of the default implementations of `Simple Commands` console and commands.
 
 - [**Basics**](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Basics) : Outline how to get the console up and running as well as the input that controls the console.
 - [**Commands**](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Commands): Shows how to use and define commands.
