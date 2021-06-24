@@ -1,1 +1,1 @@
-guide
+> **Note**: Console UI has been designed to fit a landscape screen. The default console UI does not take mobile devices into consideration. This however can be reimplemented or adjusted by the user by creating a custom UI.
