@@ -14,6 +14,8 @@ A quick and simple `Drag-n-Drop` solution for creating an in-game command consol
 * Support for Legacy & New input system.
 * Support commands with any amount of parameters (including optional parameters).
 
+//IMAGE OF MAIN FEATURES IN A NICE DIAGONALLY CUT PATTERN, SIDE BY SIDE WITH EACH OTHER.
+
 > **Note**: Console UI has been designed to fit a landscape screen. The default console UI does not take mobile devices into consideration. This however can be reimplemented or adjusted by the user by creating a custom UI.
 
 ## Quick Links
