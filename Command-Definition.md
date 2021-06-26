@@ -1,6 +1,8 @@
 ## Defining Commands
 Commands are very simple to define using the `[SCCommand]` attribute.
 
+//QUICK IMAGE OF COMMAND DEFINITION.
+
 The `[SCCommand]` attribute has three optional arguments:
 - **commandKey**: Gives the command a custom name, if not provided, the system tries to use the methods name.
 - **commandDesc**: Gives the command a custom description, if not provided, no description will exist.
@@ -12,6 +14,8 @@ Three different build targets exist:
 - **PRODUCTION_AND_DEVELOPMENT**:  Command will only be usable on both development and production builds.
 
 Commands can have aliases by adding several of the same attributes but using different `commandKey` values.
+
+//IMAGE WITH MULTIPLE ATTRIBUTES.
 
 ### Example:
 ```C#
