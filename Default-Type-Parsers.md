@@ -25,4 +25,4 @@ Type | String Input Format | Example | Notes
 **Vector4** | `(val, val, val, val)` | `(10,20,30,40)`
 **Rect** | `(val, val, val, val)` | `(10,20,30,40)`
 
-As noted above, the difference between float, int or double does not need to be denoted using `f`, `d`, or any symbol. This is because the commands are processed on the game initialization and so they will already know what the value that has been provided should be converted to.
+As noted above, the difference between float, int or double does not need to be suffixed using `f`, `d`, or any symbol. This is because the commands are processed on the game initialization and so they will already know what the value that has been provided should be converted to.
