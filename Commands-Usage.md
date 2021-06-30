@@ -3,14 +3,14 @@ Entering a command is as simple as typing out the command key and its arguments.
 
 **Try input and submit the following command**:  _sc_command_list_
 
-//INSERT THE INPUT FOR EXAMPLE CODE AND PRESS ENTER GIF.
+![Command Input GIF](https://github.com/KMiseckas/SimpleCommands-Community/blob/main/docs/gifs/Command%20Input%20GIF.gif)
 
 > **Note**: The system automatically converts everything to lowercase, so it does not matter whether the command is entered upper or lowercase.
 
 ## Command Arguments
 The suggestion box can be used to determine what the arguments and their types are, as seen in the example below:  
   
-//INSERT IMAGE THAT SHOWS THE SUGGESTION BOX ARGUMENTS FOR A COMMAND WITH A HIGHLIGHTED BOX AROUND IT.
+![Command Details Panel GIF](https://github.com/KMiseckas/SimpleCommands-Community/blob/main/docs/gifs/Detail_box.gif)
 
 - Arguments are displayed in the following format within the suggestion panel: \<int32>, \<Vector3>, Type, and etc.
 - When typing out a command, the angle brackets must be ignored (\< & \>).
@@ -33,7 +33,7 @@ The project defines some default instances that can be used as `Target` argument
   
 If a command suggestion box contains the notation `[Target]` that means the command can only be executed on instances. If the `[Target]` argument is left null/empty during command submission, the command will try to invoke every possible scene object that contains that method. 
 
-![Target Example](https://github.com/KMiseckas/SimpleCommands-Community/blob/main/docs/images/Target_Example%20(2).png)
+![Target Example](https://github.com/KMiseckas/SimpleCommands-Community/blob/main/docs/images/TargetExample.png)
 
 > **Note**: Depending on object count in a scene, this command may be slow, it is recommended targets are given as arguments so the correct objects are targeted when invoking a command or a custom implementation for a specific [Target] is created.
 
