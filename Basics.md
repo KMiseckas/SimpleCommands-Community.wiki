@@ -1,7 +1,7 @@
 ## Set-Up
 Simply 'Drag-n-Drop' the `SCDefault` prefab into a scene.
 
-//INSERT DRAG AND DROP GIF
+![Drag n Drop Gif](https://github.com/KMiseckas/SimpleCommands-Community/blob/main/docs/gifs/Drag_N_Drop.gif)
 
 - **`SCDefault` prefab path**: *Assets/SimpleCommands/Assets/SCDefault.prefab*
 
@@ -20,19 +20,13 @@ The inputs logic can be changed, more on this in [Creating Custom Functionality]
 ## Command Suggestion & Detail Panel
 A suggestion panel is displayed during command input. It displays the closest matching commands to the one being input.
 
-//INSERT SUGGESTION AUTO-FIND FUNCTIONALITY GIF.
-
 Suggestions can be clicked on to instantly fill the input field with the command name.
 
-//INSERT CLICK AND FILL FROM SUGGESTION BOX GIF.
+![Detail Panel Gif](https://github.com/KMiseckas/SimpleCommands-Community/blob/main/docs/gifs/Detail_box.gif)
 
 The suggestion box also displays some useful information such as the number of arguments, their types, and whether the command is of a `static` or `non-static` nature. More in [Commands](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Commands) section.  
 
-//INSERT IMAGE WITH HIGHLIGHTED [TARGET] EXAMPLE.
-
 ## Print Console Log
 Another base feature is the ability to print the console to a `.txt` file. Use the `print` button or command `sc_print`.  
-
-//INSERT IMAGE OF FILE.TXT
   
 > **Note**: Clearing the console does not clear the full history, this means the log file will still contain all the cleared text.
