@@ -33,7 +33,7 @@ The project defines some default instances that can be used as `Target` argument
   
 If a command suggestion box contains the notation `[Target]` that means the command can only be executed on instances. If the `[Target]` argument is left null/empty during command submission, the command will try to invoke every possible scene object that contains that method. 
 
-![Target Example](https://github.com/KMiseckas/SimpleCommands-Community/blob/main/docs/images/Target_Example.png)
+![Target Example](https://github.com/KMiseckas/SimpleCommands-Community/blob/main/docs/images/Target_Example%20(2).png)
 
 > **Note**: Depending on object count in a scene, this command may be slow, it is recommended targets are given as arguments so the correct objects are targeted when invoking a command or a custom implementation for a specific [Target] is created.
 
