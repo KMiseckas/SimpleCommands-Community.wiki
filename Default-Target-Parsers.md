@@ -10,8 +10,8 @@ These are the in-built targets that can be used as arguments.
 Target | String Input Format | Example | Notes
 -----|------- | ------------- | ----
 **Default** | - | - | If no argument is given for target then command will target all game objects that contain the command method.
-**Tag** | `[t:val]`,`[tag:val]` | `[t:exampleTag]` or `[tag:exampleTag]` | Targets all game objects with a given tag.
-**Name** | `[n:val]`, `[n:val]` | `[n:exampleName]`, `[name:exampleName]` | Targets all game objects with a given name.
+**Tag** | `[t:val]``[tag:val]` | `[t:exampleTag]` or `[tag:exampleTag]` | Targets all game objects with a given tag.
+**Name** | `[n:val]` `[n:val]` | `[n:exampleName]`, `[name:exampleName]` | Targets all game objects with a given name.
 **Runtime Instance ID** | `[id:val]` | `[id:2352]` | Targets a specific object that contains that run time instance ID
 
 More targets can be added by following the [**Custom Target Parsing**](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Custom-Target-Parsing) section.  
