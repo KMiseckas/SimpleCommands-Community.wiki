@@ -9,6 +9,8 @@ You can define your own methods as parsers using the `SCTypeParser` attribute by
 1. The method must have a return type of `object`.
 1. The method must have a single parameter of `string`.
 
+> The method can be private or public and be located within any package or class.
+
 For example:
 ```c#
 //Simple int parser - takes a string input and parses it into an `int` object.
@@ -18,7 +20,7 @@ private static object ParseInt(string s)
     return int.Parse(s);
 }
 
-//Random example of `MyEnemy` type.
+//Random example of `MyEnemy` type parser. Example usage `SpawnEnemyCommand (20, EnemyName)`
 [SCTypeParser]
 private static object ParseMyEnemy(string s)
 {
