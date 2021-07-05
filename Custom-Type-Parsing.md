@@ -26,6 +26,9 @@ private static object ParseMyEnemy(string s)
 {
     string[] data = s.split(,);
 
+    //data[0] = 20
+    //data[1] = EnemyName
+ 
     return new MyEnemy(int.Parse(data[0]), data[1]);
 }
 ```
