@@ -15,27 +15,28 @@ The suggestion box can be used to determine what the arguments and their types a
 - Arguments are displayed in the following format within the suggestion panel: \<int32>, \<Vector3>, Type, and etc.
 - When typing out a command, the angle brackets must be ignored (\< & \>).
 - When typing out a command for types such as Vector2, brackets are optional: **(10,12,2)** or **10,12,2** will work.
+- Any argument can be surrounded in quotation marks `(“)` or apostrophes `(‘)` to denote that anything within them should be counted as a single value. Originally meant only for text input, but left in so it works with any type of argument input.
 - More on supported types in the [**Default Type Parsers**](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Default-Type-Parsers) section.
 
 > **Note**: More details can be requested about a command by using the command `sc_command_help <string: commandName>`. This will output more information (if applicable) to the console window.  
 
-> **Note**: Different types will take different formats for arguments when inputting commands. This is because each type contains its own unique parser, which the user may also define or re-define existing ones, more in [Custom Type Parsing](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Custom-Type-Parsing).
+> **Note**: Different types will take different formats for arguments when inputting commands. This is because each type contains its own unique parser, which the user can also define or override from existing ones, more in [Custom Type Parsing](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Custom-Type-Parsing).
 
-**Example Arguments**: commandKey \<int32> \<Vector2> \<float>(opt)  
-**Example Input**: commandKey 20 (2,3)
+**Example Arguments**: commandKey \<int32> \<Vector2> \<string> \<float>(opt)
+**Example Input**: commandKey 20 (2,3) “Well Hello There”
   
 Note: The _(opt)_ notation means the argument is optional.
 
 ## Command Targets
-Some commands can only be invoked on `Targets`, in other words, they only invoke on instances.  
+Some commands can only be invoked on `Targets`, in other words, they only invoke on class instances.  
 
 The project defines some default instances that can be used as `Target` arguments, more on this in the [Default Target Parsers](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Default-Target-Parsers) section.  
   
-If a command suggestion box contains the notation `[Target]` that means the command can only be executed on instances. If the `[Target]` argument is left null/empty during command submission, the command will try to invoke every possible scene object that contains that method. 
+If a command suggestion box contains the notation `[Target]` that means the command can only be executed on instances. If the `[Target]` argument is left null/empty during command submission, by default the command will try to invoke every possible monobehaviour object that contains that method. 
 
 ![Target Example](https://github.com/KMiseckas/SimpleCommands-Community/blob/main/docs/images/TargetExample.png)
 
-> **Note**: Depending on object count in a scene, this command may be slow, it is recommended targets are given as arguments so the correct objects are targeted when invoking a command or a custom implementation for a specific [Target] is created.
+> **Note**: Depending on object count in a scene, this command may be slow, it is recommended targets are given as arguments so the correct objects are targeted when invoking a command or better yet a custom implementation for a specific [Target] is created.
 
 - Target argument has to be filled out within square brackets `[...]`.
 - Target argument must have a `key` and a `value`, where the `key` describes the type of target and the `value` is the target identifier, `[tag=example_tag]`
