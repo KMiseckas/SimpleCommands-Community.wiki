@@ -3,7 +3,7 @@ SimpleCommands project comes with several in-built targets that can be used as a
   
 In summary, if a `SCCommand` attribute is added to a non-static method, then the command will contain an optional parameter of `[Target]`. The argument for that parameter can be entered anywhere within the command as long as the argument is covered in square brackets, for example: [t:tagName].
 
-Default parsers can be found within the **`CommandTargetParserMap`** class.
+Default parsers can be found within the **`DefaultTargetParsers`** class .
 
 ## Implemented Targets
 These are the in-built targets that can be used as arguments.
@@ -17,3 +17,4 @@ Target | String Input Format | Example | Notes
 More targets can be added by following the [**Custom Target Parsing**](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Custom-Target-Parsing) section.  
 
 > Note: In some cases it could be easier to write a command that executes on targets provided by normal arguments to the methods parameters rather than writing your own [Target] parser.
+
