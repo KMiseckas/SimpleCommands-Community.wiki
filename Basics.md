@@ -1,12 +1,20 @@
 ## Set-Up
 Simply 'Drag-n-Drop' the `SCDefault` prefab into a scene.
+Create an `EventSystem` game object within your scene.
+
+
+An event system is required because the default implementation of the `SimpleCommands` uses the `Unity` UI to create and interact with the console.
+
+> Note: The `EventSystem` must exist on any scene where the console will be used.
 
 ![Drag n Drop Gif](https://github.com/KMiseckas/SimpleCommands-Community/blob/main/docs/gifs/Drag_N_Drop.gif)
+
+///INCLUDE EVENT SYSTEM CREATION GIF
 
 - **`SCDefault` prefab path**: *Assets/SimpleCommands/Assets/SCDefault.prefab*
 
 ## Input
-The command console supports both `legacy` and the `new input system`. It uses `Pre-processors` to detect which input is being used by open Unity project. As well as using keyboard input, several buttons have been provided in the default console UI implementation.
+The command console supports both `legacy` and the `new input system`. It uses `Pre-processors` to detect which input is being used by the currently open Unity project. Keyboard and button input has also been provided in the default console UI implementation.
 
 ### Inputs as follows:
 
@@ -15,7 +23,7 @@ The command console supports both `legacy` and the `new input system`. It uses `
 * Submit Input: `Enter`
 * Cycle Previous Input: `Down Arrow` / `Up Arrow`
 
-The inputs logic can be changed, more on this in [Creating Custom Functionality](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Creating-Custom-Functionality) section.
+The input logic can be changed, more on this in the [Creating Custom Functionality](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Creating-Custom-Functionality) section.
 
 ## Command Suggestion & Detail Panel
 A suggestion panel is displayed during command input. It displays the closest matching commands to the one being input.
