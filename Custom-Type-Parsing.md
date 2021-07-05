@@ -20,7 +20,7 @@ private static object ParseInt(string s)
     return int.Parse(s);
 }
 
-//Random example of `MyEnemy` type parser. Example usage `SpawnEnemyCommand (20, EnemyName)`
+//Random example of `MyEnemy` type parser. Example usage `SpawnEnemyCommand '20,EnemyName'`
 [SCTypeParser]
 private static object ParseMyEnemy(string s)
 {
