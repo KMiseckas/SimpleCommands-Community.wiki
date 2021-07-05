@@ -1,5 +1,5 @@
 ## Simple Commands - Unity In-Game Console
-A quick and simple `Drag-n-Drop` solution for creating an in-game command console with easy command definitions, and extensible features.
+A quick and simple `Drag-n-Drop` solution for creating an in-game command console with easy command and type parser definitions, with extensible features.
 
 //ADD IMAGE/GIF HERE
 
