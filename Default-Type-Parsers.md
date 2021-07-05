@@ -3,7 +3,7 @@ SimpleCommands project comes with several in-built types that can be used as arg
   
 In summary, if a `SCCommand` attribute is added to a method that contains arguments of types that are not in the parser collection, then the command will not work.
 
-Default parsers can be found within the **`ParserMap`** class.
+Default parsers can be found within the **`DefaultTypeParsers`** class and can be overridden if desired by following instructions in the  [**Custom Type Parsing**](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Custom-Type-Parsing) section.  
 
 ## Implemented Types
 These are the in-built types that can be used as arguments.
@@ -16,7 +16,7 @@ Type | String Input Format | Example | Notes
 **byte** | `val` | `10000` etc
 **uint** | `val` | `1`, `2` and etc
 **bool** |`val`| `true` or `false`
-**string** | `val`| `text`
+**string** | `val`| `text` or `”text with spaces` or `’text with “quotation”’`
 **char** | `val` | `c`
 **GameObject** | `id:InstanceIDVal` or `n:NameVal` or `t:TagVal`| `id:23353` or `n:objectName` or `t:tagName` | Returns first gameobject with specified arguments
 **GameObject[]** | `id:InstanceIDVal` or `n:NameVal` or `t:TagVal`| `id:23353` or `n:objectName` or `t:tagName` | Returns all gameobjects with specified arguments
