@@ -10,7 +10,6 @@
   * [Custom Type Parsing](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Custom-Type-Parsing)
   * [Custom Target Parsing](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Custom-Target-Parsing)
   * [Customising UI](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Customising-UI)
-  * [Creating Custom UI](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Creating-Custom-UI)
   * [Creating Custom Functionality](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Creating-Custom-Functionality)
 - [Default Implementation](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Default-Implementation)
   * [SCCore](https://github.com/KMiseckas/SimpleCommands-Community/wiki/SCCore)
