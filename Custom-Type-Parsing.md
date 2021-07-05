@@ -1,5 +1,5 @@
 ### Type Parsing
-Type parsing is required so that when a command is issued the system knows how to convert the argument strings into their respective types. For example, if you give a command an \<int> as a text argument then the system needs to know what logic to run to parse the text into an int, though an int being a simple example.
+Type parsing is required so that when a command is issued the system knows how to convert the argument strings into their respective types. For example, if you give a command an \<int> as an argument then the system needs to know what logic to run to parse the text into an int, though an int being a simple example.
 
 ### Type Parser Attribute
 Parsers under the hood are just functions that return an object from `string` input. Type parsers are defined using a `SCTypeParser` attribute above a function that will run the parsing logic. 
