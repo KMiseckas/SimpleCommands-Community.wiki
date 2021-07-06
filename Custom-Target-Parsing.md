@@ -16,7 +16,7 @@ For example:
 ```c#
 // The `[Target]` argument would look as follows: [Enemy=ExampleEnemy]
 [SCTargetParser("Enemy"]
-private static object ParseInt(string s)
+private static object[] ParseEnemyTarget(SCCommand c, string s)
 {
     return ...;//Parse logic to find a correct Enemy object
 }
