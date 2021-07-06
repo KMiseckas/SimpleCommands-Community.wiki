@@ -12,6 +12,6 @@
   * [Customising UI](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Customising-UI)
   * [Other](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Other)
 - [Default Implementation](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Default-Implementation)
-  * [SCCore](https://github.com/KMiseckas/SimpleCommands-Community/wiki/SCCore)
+  * [SCDefault](https://github.com/KMiseckas/SimpleCommands-Community/wiki/SCDefault)
   * [Console UI](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Console-UI)
   * [Command Suggester](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Command-Suggester)
