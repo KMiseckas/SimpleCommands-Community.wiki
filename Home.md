@@ -1,7 +1,5 @@
-## Simple Commands - Unity In-Game Console
+![Logo](https://github.com/KMiseckas/SimpleCommands-Community/blob/main/docs/images/Logo.png)
 A quick and simple `Drag-n-Drop` solution for creating an in-game command console with easy command and type parser definitions, with extensible features.
-
-//ADD IMAGE/GIF HERE
 
 ### Main Features
 * Easy set-up using 'Drag-n-Drop' prefab.
@@ -13,8 +11,6 @@ A quick and simple `Drag-n-Drop` solution for creating an in-game command consol
 * Command suggestion & detail UI panel.
 * Support for Legacy & New input system.
 * Support commands with any amount of parameters (including optional parameters).
-
-//IMAGE OF MAIN FEATURES IN A NICE DIAGONALLY CUT PATTERN, SIDE BY SIDE WITH EACH OTHER.
 
 > **Note**: Console UI has been designed to fit a landscape screen. The default console UI does not take mobile devices into consideration. This however can be reimplemented or adjusted by the user by creating a custom UI.
 
