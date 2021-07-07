@@ -9,7 +9,7 @@ An event system is required because the default implementation of the `SimpleCom
 
 ![Drag n Drop Gif](https://github.com/KMiseckas/SimpleCommands-Community/blob/main/docs/gifs/Drag_N_Drop.gif)
 
-///INCLUDE EVENT SYSTEM CREATION GIF
+![EventSystem](https://github.com/KMiseckas/SimpleCommands-Community/blob/main/docs/gifs/EventSystem.gif)  
 
 - **`SCDefault` prefab path**: *Assets/SimpleCommands/Assets/SCDefault.prefab*
 
