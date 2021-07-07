@@ -36,5 +36,5 @@ private static object ParseMyEnemy(string s)
 ### Type Parser Class Override
 If required, the system allows changes to how Types are parsed, created or retrieved. Simply extend `TypeParsersMap` and override the virtual functions to your specific needs and add to your own `SimpleCommands` main class.  
 
-/// Image 
+![Type Parser Override](https://github.com/KMiseckas/SimpleCommands-Community/blob/main/docs/images/Create%20Type%20Parser.png)
 
