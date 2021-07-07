@@ -2,6 +2,8 @@
 UI can be customized either with simple changes or a complete overhaul.  
   
 The UI is not a core part of the `SimpleCommands` project but rather a default implementation that has been provided alongside the project. This UI is created using the Unity UI system and therefore contains all the customization features that Unity provides, for example, changing console colours, font, properties etc.
+
+/// GIF Customizing
  
 ### Creating Custom UI
 As mentioned in the previous section, the UI is not a core system but is rather an implementation on top of several core abstract classes that the main `SimpleCommands` class requires in order for the system to work.  
