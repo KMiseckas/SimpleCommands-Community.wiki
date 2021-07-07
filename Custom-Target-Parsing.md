@@ -24,6 +24,6 @@ private static object[] ParseEnemyTarget(SCCommand c, string s)
 ### Target Parser Class Override
 If required, the system allows changes to how Targets are parsed, created, or retrieved. Simply extend `TargetParsersMap` and override the virtual functions to your specific needs and add to your own `SimpleCommands` main class.  
 
-/// Image 
+![Target Parser Override](https://github.com/KMiseckas/SimpleCommands-Community/blob/main/docs/images/Target%20Parser.png)
 
 
