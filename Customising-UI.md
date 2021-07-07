@@ -15,4 +15,6 @@ To create a Custom UI, the developer can use the technology they want as long as
   
 To add an implementation as one to use by the system, simply extend `SCBase` and drag-in/initialize the fields with the new implementations.
 
+/// Insert image
+
 > Note that the abstract classes only contain the bare minimum that the `SimpleCommands` system requires, any additional features are up to the developer to implement. For example, things such as scrolling, effects, text colours, suggestion on-click events, and etc.
