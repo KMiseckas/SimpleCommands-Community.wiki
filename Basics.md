@@ -23,7 +23,13 @@ The command console supports both `legacy` and the `new input system`. It uses `
 * Submit Input: `Enter`
 * Cycle Previous Input: `Down Arrow` / `Up Arrow`
 
-The input logic can be changed, more on this in the [Creating Custom Functionality](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Creating-Custom-Functionality) section.
+The input logic can be changed. For legacy input system this can be done by overriding `SCBase` methods: 
+* `ToggleInputLegacy()`
+* `IssueCommandInputLegacy()`
+* `PreviousCommandInputLegacy()`
+* `NextCommandInputLegacy()`  
+  
+or if using the new input system, then simply by providing a different input action map to the `PlayerInput` component on `SCDefault` object.
 
 ## Command Suggestion & Detail Panel
 A suggestion panel is displayed during command input. It displays the closest matching commands to the one being input.
