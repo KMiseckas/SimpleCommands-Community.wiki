@@ -18,8 +18,8 @@ The command console supports both `legacy` and the `new input system`. It uses `
 
 ### Inputs as follows:
 
-* Open Console: `¬`
-* Close Console: `¬`
+* Open Console: `¬` + `left ctrl`
+* Close Console: `¬` + `left ctrl`
 * Submit Input: `Enter`
 * Cycle Previous Input: `Down Arrow` / `Up Arrow`
 
