@@ -6,8 +6,8 @@ A quick and simple `Drag-n-Drop` solution for creating an in-game command consol
 * Built on top of interfaces, easily extensible.
 * Fast command definitions using `[SCComand]` attribute.
 * Command execution on static and non-static functions.
-* Extensible list of `Type` parsers for command arguments.
-* Extensible list of `Target` parsers for command invoke targets.
+* Easily extensible list of `Type` parsers for command arguments.
+* Easily extensible list of `Target` parsers for command invoke targets.
 * Command suggestion & detail UI panel.
 * Support for Legacy & New input system.
 * Support commands with any amount of parameters (including optional parameters).
