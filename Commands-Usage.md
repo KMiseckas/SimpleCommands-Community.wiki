@@ -14,8 +14,7 @@ The suggestion box can be used to determine what the arguments and their types a
 
 - Arguments are displayed in the following format within the suggestion panel: \<int32>, \<Vector3>, Type, and etc.
 - When typing out a command, the angle brackets must be ignored (\< & \>).
-- When typing out a command for types such as Vector2, brackets are optional: **(10,12,2)** or **10,12,2** will work.
-- Any argument can be surrounded in quotation marks `(“)` or apostrophes `(‘)` to denote that anything within them should be counted as a single value. Originally meant only for text input, but left in so it works with any type of argument input.
+- Any argument can be surrounded in either double quote, single quote, or back quote characters ( “, ' or ` ) to denote that anything within them should be counted as a single argument. Works with any type of argument and is also used for nested command arguments (See Below).
 - More on supported types in the [**Default Type Parsers**](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Default-Type-Parsers) section.
 
 > **Note**: More details can be requested about a command by using the command `sc_command_help <string: commandName>`. This will output more information (if applicable) to the console window.  
@@ -43,3 +42,24 @@ If a command suggestion box contains the notation `[Target]` that means the comm
 - An `=` sign must be used between the `key` and the `value`.  
 
 More target parsers can be added by the user, this is covered in the [Custom Target Parsing](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Custom-Target-Parsing) section.
+
+## Nested Commands
+The asset supports 2 levels of nested assets. This means that commands can be inserted as arguments, and that nested command will be executed to return a value for the main command.  
+  
+For example, take a command that takes an `<int>` as an argument:  
+* print_out_int <int32>
+  
+You may want to print out a value that another game object provides. With nested commands we can do this:  
+* print_out_int '@get_object_id [name=Enemy_2]'
+
+This will execute the command of `get_object_id` on an instance of GameObject that is named `Enemy_2`, this command will return an `int` type. The `print_out_int` command will then take this `int` and print out the result.  
+  
+We could go deeper and make the command messier by nesting more commands, for example:  
+* print_out_int `@find_difference "@multiply 2 3" "@multiply 4 5"'  
+  
+In this example, we are going to print out a value that is the difference between 2 values. Command `find_difference` takes 2 ints which are provided from 2 other commands.  
+  
+Rules for writing nested commands:
+* A nested command must be enclosed with either Single Quote, Back Quote or Double Quote. 
+* A nested command that is nested within another nested command cannot contain the same enclosure character. If the parent nested command is using the `SingleQuote` then the nested command must be either `Back Quote` or `Double Quote`. This is the current limitation of the system.
+* Before a command name is given, the symbol `@` must be used as seen in the examples above. This denotes that it is a command that is being requested for execution.
