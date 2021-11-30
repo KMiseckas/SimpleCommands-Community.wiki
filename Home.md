@@ -17,5 +17,5 @@ A quick and simple `Drag-n-Drop` solution for creating an in-game command consol
 
 ## Quick Links
 - [**Quick Guide**](https://github.com/KMiseckas/SimpleCommands-Community/wiki/Quick-Guide) to get started.
-- [**Asset Store Page**](https://github.com/KMiseckas/SimpleCommands-Community/wiki).
+- [**Asset Store Page**](https://assetstore.unity.com/packages/slug/199595?_ga=2.26505213.1146289208.1638298819-1554363740.1625960340).
 - [**Issues Page**](https://github.com/KMiseckas/SimpleCommands-Community/issues) for bug, query or feature requests.
